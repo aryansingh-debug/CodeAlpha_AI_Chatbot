@@ -73,5 +73,5 @@ Never share your Gemini API key or upload it to GitHub. Keep it in an environmen
 
 ## Author
 
-Aryan Singh
+Aryan Raj
 
