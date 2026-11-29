@@ -75,4 +75,3 @@ Never share your Gemini API key or upload it to GitHub. Keep it in an environmen
 
 Aryan Singh
 
-GitHub: [aryansingh-debug](https://github.com/aryansingh-debug)
